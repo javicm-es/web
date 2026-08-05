@@ -7,6 +7,7 @@ body {
   min-height: 100vh;
   font-family: -apple-system, system-ui, sans-serif;
   color: #f8fafc;
+  overflow-x: hidden;
   background:
     linear-gradient(rgba(15, 23, 42, 0.35), rgba(15, 23, 42, 0.55)),
     url('../img/wallpaper.jpg') center/cover fixed;
@@ -17,11 +18,25 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 12px;
   padding: 0 16px;
   background: rgba(15, 23, 42, 0.35);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
   font-size: 13px;
+}
+
+.menu-left {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.clock {
+  flex-shrink: 0;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
 }
 
 .menu-left,
@@ -129,13 +144,45 @@ p {
 }
 
 @media (max-width: 640px) {
+  body {
+    background-attachment: scroll;
+  }
+
   .menu {
-    font-size: 11px;
-    padding: 0 12px;
+    height: auto;
+    padding: 10px 12px;
+    font-size: 10.5px;
+  }
+
+  .menu-left {
+    max-width: calc(100vw - 110px);
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 14px;
+  }
+
+  .window {
+    width: 100%;
+    border-radius: 16px;
   }
 
   .content {
-    padding: 40px 18px;
+    padding: 32px 16px;
+  }
+
+  h1 {
+    font-size: clamp(1.9rem, 9vw, 2.7rem);
+  }
+
+  p {
+    font-size: 0.98rem;
+  }
+
+  .buttons {
+    flex-direction: column;
+    align-items: stretch;
   }
 
   .buttons a {
