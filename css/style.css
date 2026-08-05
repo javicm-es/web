@@ -1,8 +1,1 @@
-
-body{margin:0;font-family:-apple-system,system-ui;background:linear-gradient(135deg,#0b1020,#4b6cb7);height:100vh;display:flex;align-items:center;justify-content:center}
-.window{width:900px;height:550px;border-radius:14px;background:rgba(40,40,45,.75);backdrop-filter:blur(30px);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5)}
-.titlebar{height:42px;background:rgba(255,255,255,.08);display:flex;align-items:center;position:relative}
-.traffic{display:flex;gap:8px;padding-left:14px}.traffic span{width:12px;height:12px;border-radius:50%;display:block}
-.red{background:#ff5f57}.yellow{background:#febc2e}.green{background:#28c840}
-.title{position:absolute;left:0;right:0;text-align:center;color:#ddd;font-weight:600}
-.content{padding:20px;color:#eaeaea;font-family:Menlo,monospace}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,system-ui;background:url('../img/wallpaper.jpg') center/cover fixed;height:100vh;color:#fff}.menu{height:34px;display:flex;justify-content:space-between;align-items:center;padding:0 16px;background:rgba(255,255,255,.12);backdrop-filter:blur(16px)}.hero{display:flex;align-items:center;justify-content:center;height:calc(100vh - 34px)}.window{width:min(760px,90vw);background:rgba(255,255,255,.12);backdrop-filter:blur(24px);border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.2)}.title{height:46px;background:rgba(255,255,255,.08);display:flex;align-items:center;padding:0 14px}.b{width:12px;height:12px;border-radius:50%;margin-right:8px}.r{background:#ff5f57}.y{background:#febc2e}.g{background:#28c840}.tt{margin:auto}.content{text-align:center;padding:60px}a{display:inline-block;margin:8px;padding:12px 20px;color:#fff;text-decoration:none;background:rgba(255,255,255,.15);border-radius:12px}
