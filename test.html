@@ -47,6 +47,12 @@
       width: 12px;
       height: 12px;
       border-radius: 50%;
+      display: block;
+      cursor: pointer;
+    }
+
+    .light:hover {
+      filter: brightness(0.9);
     }
 
     .red { background: #ff5f57; }
@@ -139,9 +145,9 @@
   <main class="window">
     <div class="titlebar">
       <div class="traffic-lights">
-        <span class="light red"></span>
-        <span class="light yellow"></span>
-        <span class="light green"></span>
+        <a href="/" aria-label="Ir a la página raíz"><span class="light red"></span></a>
+        <a href="/" aria-label="Ir a la página raíz"><span class="light yellow"></span></a>
+        <a href="/" aria-label="Ir a la página raíz"><span class="light green"></span></a>
       </div>
       <div class="title">test.html</div>
     </div>
